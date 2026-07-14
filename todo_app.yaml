@@ -18,6 +18,6 @@ spec:
       - name: ecr-secret
       containers:
       - name: todo-app02
-        image: 183071452060.dkr.ecr.ap-northeast-2.amazonaws.com/todo-app02:latest
+        image: 183071452060.dkr.ecr.ap-northeast-2.amazonaws.com/todo-app02:1b688d5
         ports:
         - containerPort: 5000
